@@ -18,12 +18,14 @@ def total(prices):
 # A
 # A
 def apply_discount(price, percent):
+    percent = min(percent, 100)
     return price * (100 - percent) / 100
 
 def add_tax(price, rate=0.15):
     return price * (1 + rate)
+
 def apply_coupon(price):
-    return price - 5
+     return max(price - 5, 0)
 
 def search_by_name(products, text):
     return [p for p in products if text.lower() in p.name.lower()]
@@ -36,3 +38,8 @@ def in_stock(stock, sku):
 
 def count_products(products):
     return len(products)
+def format_price(price):
+    return f"{price:,} Toman"
+
+def list_names(products):
+    return [p.name for p in products]

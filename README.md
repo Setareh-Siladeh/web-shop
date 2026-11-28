@@ -6,3 +6,4 @@ Install pytest with: pip install pytest
 Contact: shop@example.com
 To test, run: python -m pytest -q
 License: MIT
+Status: stable

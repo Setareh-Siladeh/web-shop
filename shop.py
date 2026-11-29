@@ -43,3 +43,6 @@ def format_price(price):
 
 def list_names(products):
     return [p.name for p in products]
+
+def low_stock(stock, threshold=5):
+    return [sku for sku, qty in stock.items() if qty < threshold]

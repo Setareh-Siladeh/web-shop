@@ -43,3 +43,6 @@ def format_price(price):
 
 def list_names(products):
     return [p.name for p in products]
+
+def out_of_stock(stock):
+    return [sku for sku, qty in stock.items() if qty == 0]

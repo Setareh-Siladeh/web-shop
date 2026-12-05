@@ -46,3 +46,5 @@ def list_names(products):
 
 def low_stock(stock, threshold=5):
     return [sku for sku, qty in stock.items() if qty < threshold]
+def out_of_stock(stock):
+    return [sku for sku, qty in stock.items() if qty == 0]
